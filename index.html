@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teamtide - Plan, track and ship work together</title>
+  <meta name="description" content="Teamtide is a simple workspace for small teams to plan projects, track tasks and ship on time.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="#top" aria-label="Teamtide home">
+        <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="currentColor" class="logo-bg"/>
+          <path d="M6 19c3-4 6-4 9 0s6 4 11 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+          <path d="M6 12c3-4 6-4 9 0s6 4 11 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+        </svg>
+        <span>Teamtide</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+        <span class="sr-only">Open menu</span>
+        <span class="bar" aria-hidden="true"></span>
+      </button>
+
+      <nav id="nav-menu" class="nav-menu" aria-label="Main">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn-small" href="#contact">Contact us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Project planning for small teams</p>
+          <h1>Plan, track and ship work <span class="accent">without the chaos</span></h1>
+          <p class="lead">Teamtide brings your tasks, deadlines and team updates into one calm workspace,
+            so everyone knows what to do next.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#pricing">Start free trial</a>
+            <a class="btn btn-ghost" href="#features">See features</a>
+          </div>
+          <p class="hero-note">14-day free trial &middot; No credit card required</p>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="mock">
+            <div class="mock-bar"><span></span><span></span><span></span></div>
+            <div class="mock-body">
+              <div class="mock-col">
+                <p class="mock-title">To do</p>
+                <div class="mock-card"><i></i><b style="width:80%"></b></div>
+                <div class="mock-card"><i class="c2"></i><b style="width:60%"></b></div>
+              </div>
+              <div class="mock-col">
+                <p class="mock-title">In progress</p>
+                <div class="mock-card"><i class="c3"></i><b style="width:70%"></b></div>
+                <div class="mock-card"><i></i><b style="width:90%"></b></div>
+                <div class="mock-card"><i class="c2"></i><b style="width:50%"></b></div>
+              </div>
+              <div class="mock-col">
+                <p class="mock-title">Done</p>
+                <div class="mock-card done"><i class="c3"></i><b style="width:65%"></b></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Features</p>
+          <h2>Everything your team needs, nothing it doesn't</h2>
+          <p>Simple tools that work together, so you spend less time managing work and more time doing it.</p>
+        </div>
+
+        <div class="features">
+          <article class="feature">
+            <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 5h16M4 12h10M4 19h7"/></svg></div>
+            <h3>Boards &amp; lists</h3>
+            <p>Switch between kanban boards and simple lists. Drag tasks between stages as work moves.</p>
+          </article>
+          <article class="feature">
+            <div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
+            <h3>Timeline view</h3>
+            <p>See every deadline on one timeline and spot overlaps before they turn into late nights.</p>
+          </article>
+          <article class="feature">
+            <div class="icon"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div>
+            <h3>Comments in context</h3>
+            <p>Discuss work right on the task. Mention a teammate and they get notified instantly.</p>
+          </article>
+          <article class="feature">
+            <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="9"/></svg></div>
+            <h3>Templates</h3>
+            <p>Start new projects from reusable templates for launches, onboarding or sprints.</p>
+          </article>
+          <article class="feature">
+            <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
+            <h3>Progress reports</h3>
+            <p>Automatic weekly summaries show what shipped, what slipped and what is coming next.</p>
+          </article>
+          <article class="feature">
+            <div class="icon"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div>
+            <h3>Roles &amp; permissions</h3>
+            <p>Invite clients as guests and control exactly which projects each person can see.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section section-alt" id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Pricing</p>
+          <h2>Simple pricing that grows with you</h2>
+          <p>Start free. Upgrade when your team is ready. Cancel anytime.</p>
+        </div>
+
+        <div class="pricing">
+          <article class="plan">
+            <h3>Starter</h3>
+            <p class="plan-desc">For individuals and side projects.</p>
+            <p class="price"><span class="amount">$0</span><span class="per">/ month</span></p>
+            <ul>
+              <li>Up to 3 projects</li>
+              <li>Boards &amp; lists</li>
+              <li>1 GB file storage</li>
+            </ul>
+            <a class="btn btn-ghost btn-block" href="#contact">Get started</a>
+          </article>
+
+          <article class="plan plan-featured">
+            <p class="badge">Most popular</p>
+            <h3>Team</h3>
+            <p class="plan-desc">For growing teams that ship together.</p>
+            <p class="price"><span class="amount">$9</span><span class="per">/ user / month</span></p>
+            <ul>
+              <li>Unlimited projects</li>
+              <li>Timeline view &amp; templates</li>
+              <li>Weekly progress reports</li>
+              <li>50 GB file storage</li>
+            </ul>
+            <a class="btn btn-block" href="#contact">Start free trial</a>
+          </article>
+
+          <article class="plan">
+            <h3>Business</h3>
+            <p class="plan-desc">For organisations with advanced needs.</p>
+            <p class="price"><span class="amount">$19</span><span class="per">/ user / month</span></p>
+            <ul>
+              <li>Everything in Team</li>
+              <li>Guest access &amp; permissions</li>
+              <li>Priority support</li>
+              <li>Unlimited storage</li>
+            </ul>
+            <a class="btn btn-ghost btn-block" href="#contact">Contact sales</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials (placeholders) -->
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Testimonials</p>
+          <h2>What teams say</h2>
+          <p class="placeholder-note">Placeholder testimonials for this template &mdash; replace with real customer quotes.</p>
+        </div>
+
+        <div class="testimonials">
+          <figure class="quote">
+            <blockquote>&ldquo;Sample quote: describe the main problem the product solved for this customer
+              and the result they saw.&rdquo;</blockquote>
+            <figcaption>
+              <span class="avatar" aria-hidden="true">A</span>
+              <span><strong>Customer Name</strong><br>Role, Company</span>
+            </figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote>&ldquo;Sample quote: highlight a favourite feature and how it changed the
+              team's daily workflow.&rdquo;</blockquote>
+            <figcaption>
+              <span class="avatar" aria-hidden="true">B</span>
+              <span><strong>Customer Name</strong><br>Role, Company</span>
+            </figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote>&ldquo;Sample quote: mention how easy onboarding was and how quickly the team
+              adopted the tool.&rdquo;</blockquote>
+            <figcaption>
+              <span class="avatar" aria-hidden="true">C</span>
+              <span><strong>Customer Name</strong><br>Role, Company</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-alt" id="faq">
+      <div class="container container-narrow">
+        <div class="section-head">
+          <p class="eyebrow">FAQ</p>
+          <h2>Frequently asked questions</h2>
+        </div>
+
+        <div class="faq">
+          <details>
+            <summary>Is there a free trial?</summary>
+            <p>Yes. Every paid plan starts with a 14-day free trial. No credit card is required to sign up.</p>
+          </details>
+          <details>
+            <summary>Can I change plans later?</summary>
+            <p>You can upgrade or downgrade at any time. Changes take effect on your next billing cycle.</p>
+          </details>
+          <details>
+            <summary>Can I import data from other tools?</summary>
+            <p>You can import tasks from a CSV file, and projects can be recreated quickly from templates.</p>
+          </details>
+          <details>
+            <summary>Do you offer discounts for non-profits?</summary>
+            <p>Yes. Get in touch using the form below and tell us about your organisation.</p>
+          </details>
+          <details>
+            <summary>How do I cancel?</summary>
+            <p>Cancel from your account settings in two clicks. You keep access until the end of the billing period.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Have a question? Let's talk.</h2>
+          <p>Send us a message and the team will get back to you within one business day.</p>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+          </div>
+          <p class="form-error" id="form-error" role="alert" hidden>Please fill in all fields with a valid email address.</p>
+          <button class="btn btn-block" type="submit">Send message</button>
+        </form>
+
+        <div class="thank-you" id="thank-you" hidden tabindex="-1">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7 12.5l3 3 7-7"/></svg>
+          <h3>Thank you!</h3>
+          <p>Your message has been received. We'll be in touch soon.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Teamtide. A fictional product for demo purposes.</p>
+      <nav aria-label="Footer">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.getElementById('nav-menu');
+    toggle.addEventListener('click', () => {
+      const open = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!open));
+      menu.classList.toggle('open', !open);
+    });
+    menu.addEventListener('click', (e) => {
+      if (e.target.closest('a')) {
+        toggle.setAttribute('aria-expanded', 'false');
+        menu.classList.remove('open');
+      }
+    });
+
+    // Contact form: no backend - validate and show a thank-you message.
+    const form = document.getElementById('contact-form');
+    const error = document.getElementById('form-error');
+    const thanks = document.getElementById('thank-you');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (!form.checkValidity()) {
+        error.hidden = false;
+        form.querySelector(':invalid').focus();
+        return;
+      }
+      form.hidden = true;
+      thanks.hidden = false;
+      thanks.focus();
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
